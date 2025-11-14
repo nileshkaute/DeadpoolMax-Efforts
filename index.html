@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deadpool - Maximum Effort Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&display=swap" rel="stylesheet">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+    <!-- SECTION 1: HERO - Maximum Effort Entry -->
+    <section class="hero relative h-screen overflow-hidden bg-gradient-to-br from-red-900  via-black to-red-900">
+        <div class="absolute inset-0 opacity-20">
+            <div class="bullet-hole" style="top: 10%; left: 15%;"></div>
+            <div class="bullet-hole" style="top: 30%; right: 20%;"></div>
+            <div class="bullet-hole" style="bottom: 25%; left: 40%;"></div>
+            <div class="bullet-hole" style="top: 60%; right: 35%;"></div>
+        </div>
+        
+        <div class="blood-drip" style="top: 0; left: 20%;"></div>
+        <div class="blood-drip" style="top: 0; left: 60%; animation-delay: 0.5s;"></div>
+        <div class="blood-drip" style="top: 0; right: 15%; animation-delay: 1s;"></div>
+     
+        
+        <div class="container mx-auto px-4 h-full flex items-center justify-center relative z-10">
+            <div class="text-center">
+                <h1 class="hero-title comic-font text-8xl md:text-9xl text-red-600 opacity-0 transform scale-50" style="text-shadow: 4px 4px 0 #000, 8px 8px 0 rgba(220, 38, 38, 0.5);">
+                     HEY YOU... YEAH YOU!
+                </h1>
+                <div class="hero-subtitle comic-font text-4xl md:text-5xl mt-6 opacity-0 transform translate-y-10">
+                    Welcome to <span class="text-red-500">DEADPOOL'S CHAOS</span>
+                </div>
+                <p class="hero-tagline marker-font text-2xl mt-4 opacity-0 text-gray-300">
+                   Breaking the fourth wall since 2016... and your browser probably.
+                </p>
+                <div class="hero-scroll mt-12 opacity-0">
+                    <div class="inline-block px-8 py-3 border-4 border-red-600 text-red-600 comic-font text-xl animate-bounce">
+                     ↓ SCROLL IF YOU DARE ↓
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+       
+    </section>
+
+    <!-- SECTION 2: ORIGIN STORY -->
+    <section class="origin-section min-h-screen py-20 bg-gradient-to-b from-black via-gray-900 to-black relative">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                ORIGIN STORY
+            </h2>
+            <p class="text-center marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                (The One Fox Keeps Rewriting... Thanks, Disney!)
+            </p>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="origin-text opacity-0 transform -translate-x-20">
+                    <div class="comic-panel bg-gray-800 p-8">
+                        <h3 class="comic-font text-4xl text-red-500 mb-6">WHO THE HELL IS DEADPOOL?</h3>
+                        <p class="text-xl leading-relaxed mb-4">
+                            Wade Wilson. Former Special Forces. Current mercenary. Permanent headache to everyone around him.
+                        </p>
+                        <p class="text-xl leading-relaxed mb-4">
+                            Got cancer. Joined a shady program. Gained healing factor. Lost my gorgeous face. Won the ability to annoy people FOREVER.
+                        </p>
+                        <p class="text-xl leading-relaxed text-gray-400 italic">
+                            "Is this a superhero origin? Anti-hero? Who cares. I look cool in red."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="origin-image opacity-0 transform translate-x-20">
+                    <div class="relative">
+                        <div class="w-full h-96 bg-gradient-to-br from-red-600 to-black rounded-lg comic-panel overflow-hidden relative group">
+                            <img src="https://wallpaper.dog/large/413614.jpg" 
+                                 alt="Deadpool" 
+                                 class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-70"></div>
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <p class="comic-font text-2xl text-red-500">Wade "Deadpool" Wilson</p>
+                                <p class="text-sm text-gray-300">World’s Worst Group Project Member</p>
+                            </div>
+                        </div>
+                        <div class="speech-bubble absolute -bottom-16 left-1/2 transform -translate-x-1/2 w-64">
+                            <p class="marker-font text-center">Yeah, that's me. You're probably wondering...</p>
+                        </div>
+
+
+        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: POWERS - Skills Showcase -->
+    <section class="powers-section min-h-screen py-20 bg-black relative overflow-hidden">
+        <div class="container mx-auto px-4 relative z-10">
+            <h2 class="section-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                SUPERPOWERS
+            </h2>
+            <p class="text-center marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                Skills? Oh, Just Immortality... and Terrible Life Choices
+            </p>
+            
+           <div class="grid md:grid-cols-3 gap-8">
+
+    <!-- HEALING FACTOR -->
+    <div class="power-card comic-panel bg-gradient-to-br from-red-900 to-red-700 p-8 transform rotate-3 opacity-0 hover:scale-105 transition-all duration-300">
+        <div class="mb-4 flex justify-center">
+            <svg class="w-20 h-20 text-red-300 animate-pulse" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M12 2 L19 9 L12 22 L5 9 Z" /> <!-- Stylized healing diamond -->
+            </svg>
+        </div>
+
+        <h3 class="comic-font text-3xl text-center mb-4 text-white">HEALING FACTOR</h3>
+        <p class="text-center text-lg text-gray-200">
+            Can't die. Tried everything. Still here. Annoying, right?
+        </p>
+    </div>
+
+
+    <!-- MASTER ASSASSIN -->
+    <div class="power-card comic-panel bg-gradient-to-br from-gray-800 to-gray-600 p-8 transform -rotate-3 opacity-0 hover:scale-105 transition-all duration-300">
+        <div class="mb-4 flex justify-center">
+            <svg class="w-20 h-20 text-gray-300 hover:rotate-12 transition-all duration-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M2 21 L12 3 L22 21 L12 16 Z" /> <!-- Dual blade assassin symbol -->
+            </svg>
+        </div>
+
+        <h3 class="comic-font text-3xl text-center mb-4 text-white">MASTER ASSASSIN</h3>
+        <p class="text-center text-lg text-gray-200">
+            Guns. Swords. Katanas. Chimichangas. I'm deadly with all of them.
+        </p>
+    </div>
+
+
+    <!-- 4TH WALL BREAKER -->
+    <div class="power-card comic-panel bg-gradient-to-br from-yellow-700 to-orange-600 p-8 transform rotate-2 opacity-0 hover:scale-105 transition-all duration-300">
+        <div class="mb-4 flex justify-center">
+            <svg class="w-20 h-20 text-yellow-200 animate-bounce" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 9 L15 9 L15 15 L9 15 Z" /> <!-- TV/Screen breaking effect -->
+            </svg>
+        </div>
+
+        <h3 class="comic-font text-3xl text-center mb-4 text-white">4TH WALL BREAKER</h3>
+        <p class="text-center text-lg text-gray-900 font-semibold">
+            I know you're reading this. Yes YOU. Nice scrolling technique.
+        </p>
+    </div>
+
+</div>
+
+            
+            <div class="mt-12 text-center">
+                <div class="speech-bubble inline-block max-w-2xl power-bubble opacity-0">
+                    <p class="marker-font text-xl">
+                        "Fun fact: I once beat up an entire army while making tacos. The tacos survived. The army didn't."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: GALLERY - Blood, Bullets & Badassery -->
+    <section class="gallery-section min-h-screen py-20 bg-gradient-to-b from-black via-red-950 to-black">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                EPIC MOMENTS
+            </h2>
+            <p class="text-center marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                Blood, Bullets & Badass Moments (PG-13... mostly)
+            </p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="gallery-item h-64 rounded-lg comic-panel overflow-hidden relative opacity-0 transform scale-75 hover:scale-105 transition-transform cursor-pointer group">
+                    <img src="https://i.abcnewsfe.com/a/1aa70843-6f36-45fa-a2b7-bf7b32e0c035/deadpool-1-ht-dp-042224_1713794594236_hpMain.jpg" 
+                         alt="Action Scene" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-red-900 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 comic-font text-3xl text-white">💥 BANG!</div>
+                </div>
+                <div class="gallery-item h-64 rounded-lg comic-panel overflow-hidden relative opacity-0 transform scale-75 hover:scale-105 transition-transform cursor-pointer group">
+                    <img src="https://i.ytimg.com/vi/NwlHtURuyKM/maxresdefault.jpg" 
+                         alt="Weapons" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 comic-font text-3xl text-white">🔫 LOCKED</div>
+                </div>
+                <div class="gallery-item h-64 rounded-lg comic-panel overflow-hidden relative opacity-0 transform scale-75 hover:scale-105 transition-transform cursor-pointer group">
+                    <img src="https://i.ytimg.com/vi/K8mJ_SJH4Jk/maxresdefault.jpg" 
+                         alt="Urban Scene" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-yellow-900 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 comic-font text-3xl text-white">⚡ LOADED</div>
+                </div>
+                <div class="gallery-item h-64 rounded-lg comic-panel overflow-hidden relative opacity-0 transform scale-75 hover:scale-105 transition-transform cursor-pointer group">
+                    <img src="http://res.cloudinary.com/ybmedia/image/upload/c_crop,h_674,w_1200,x_0,y_2/c_fill,f_auto,h_900,q_auto,w_1600/v1/m/b/e/beb55b714f2ef924e31e23b56430742f19ef4741/Deadpool-Cameo-lineup.jpg" 
+                         alt="Dark Scene" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-purple-900 via-transparent to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 comic-font text-3xl text-white">💀 DEADLY</div>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <p class="marker-font text-3xl text-red-500 gallery-caption opacity-0">
+                    *Hover over images for extra badassery*
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: QUOTES - Breaking the 4th Wall -->
+    <section class="quotes-section h-screen flex items-center bg-black relative overflow-hidden">
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="section-title comic-font text-7xl mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                DEADPOOL WISDOM
+            </h2>
+            <p class="marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                Breaking the Fourth Wall Since... Wait, What Year Is It?
+            </p>
+            
+            <div class="quote-container max-w-4xl mx-auto">
+                <div class="speech-bubble quote-bubble text-2xl md:text-4xl mb-8 opacity-0 transform scale-75">
+                    <p class="comic-font changing-quote">
+                        "MAXIMUM EFFORT!"
+                    </p>
+                </div>
+                <p class="marker-font text-xl text-gray-500 quote-note opacity-0">
+                    *Quote changes as you scroll because I can't decide which one's better*
+                </p>
+            </div>
+        </div>
+        
+        <div class="absolute inset-0 pointer-events-none opacity-10">
+            <div class="text-9xl absolute top-10 left-10 glitch">💬</div>
+            <div class="text-9xl absolute bottom-10 right-10 glitch" style="animation-delay: 0.5s;">💭</div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: VILLAINS - Enemies List -->
+    <section class="villains-section min-h-screen py-20 bg-gradient-to-b from-black via-gray-900 to-black">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                HALL OF HATERS
+            </h2>
+            <p class="text-center marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                People Who REALLY Want Me Dead (Good Luck With That)
+            </p>
+            
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+
+    <!-- AJAX -->
+    <div class="villain-card opacity-0 comic-panel group cursor-pointer overflow-hidden rounded-xl bg-gradient-to-b from-purple-900 to-purple-700">
+        
+        <div class="relative h-56 overflow-hidden">
+            <img src="https://44.media.tumblr.com/41349d5f00cedc8280a809fb12b4101c/587092fffccda283-c1/s540x810_f1/355d53570e3a1133ad588bbedbf91745f1310db1.gifv"
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125">
+        </div>
+
+        <div class="p-5">
+            <h3 class="comic-font text-4xl text-white text-center mb-2">AJAX</h3>
+            <p class="text-center text-gray-300 text-sm mb-2">Francis Freeman</p>
+
+            <p class="marker-font text-lg text-center text-purple-200 transform translate-y-10 opacity-0
+                       transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                The guy who turned my face into a microwaved burrito.
+            </p>
+        </div>
+    </div>
+
+
+
+    <!-- CABLE -->
+    <div class="villain-card opacity-0 comic-panel group cursor-pointer overflow-hidden rounded-xl bg-gradient-to-b from-green-900 to-green-700">
+        
+        <div class="relative h-56 overflow-hidden">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.WcJOthO4m6BY_Y5kU6_duAHaFP?pid=Api&P=0&h=180"
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125">
+        </div>
+
+        <div class="p-5">
+            <h3 class="comic-font text-4xl text-white text-center mb-2">CABLE</h3>
+            <p class="text-center text-gray-300 text-sm mb-2">Nathan Summers</p>
+
+            <p class="marker-font text-lg text-center text-green-200 transform translate-y-10 opacity-0
+                       transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                Time-traveling murder dad with WiFi-arm upgrade.
+            </p>
+        </div>
+    </div>
+
+
+
+    <!-- JUGGERNAUT -->
+    <div class="villain-card opacity-0 comic-panel group cursor-pointer overflow-hidden rounded-xl bg-gradient-to-b from-red-900 to-red-700">
+        
+        <div class="relative h-56 overflow-hidden">
+            <img src="https://cdn.firstcuriosity.com/wp-content/uploads/2024/06/09004736/Juggernaut-and-Deadpool-1024x576.jpg"
+                 class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125">
+        </div>
+
+        <div class="p-5">
+            <h3 class="comic-font text-4xl text-white text-center mb-2">JUGGERNAUT</h3>
+            <p class="text-center text-gray-300 text-sm mb-2">Cain Marko</p>
+
+            <p class="marker-font text-lg text-center text-red-200 transform translate-y-10 opacity-0
+                       transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                Human bulldozer. Punches like a train having a bad day.
+            </p>
+        </div>
+    </div>
+
+
+
+    <!-- BAD CGI DEADPOOL -->
+  <div class="villain-card opacity-0 comic-panel group cursor-pointer overflow-hidden rounded-xl bg-gradient-to-b from-purple-900 to-black">
+    
+    <div class="relative h-56 overflow-hidden">
+        <img src="https://static1.cbrimages.com/wordpress/wp-content/uploads/2018/06/Mr-Sinister.jpg"
+             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125 group-hover:brightness-125">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+    </div>
+
+    <div class="p-5">
+        <h3 class="comic-font text-4xl text-purple-300 text-center mb-2">MR. SINISTER</h3>
+        <p class="text-center text-gray-400 text-sm mb-2">Nathaniel Essex</p>
+
+        <p class="marker-font text-lg text-center text-purple-200 transform translate-y-10 opacity-0
+                   transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+            The “I collect mutant DNA like Pokémon cards” type of psycho.  
+            Stylish… evil… absolutely villain material.
+        </p>
+    </div>
+</div>
+
+
+
+</div>
+
+
+
+
+     <!-- GALLERY SECTION - Dynamic Masonry Grid -->
+    <section class="gallery-section bg-gradient-to-b from-black via-gray-900 to-black py-20 min-h-screen">
+        <div class="container mx-auto px-4 mb-8">
+            <h2 class="gallery-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                DEADPOOL GALLERY
+            </h2>
+            <p class="gallery-subtitle text-center marker-font text-2xl text-gray-400 opacity-0">
+                Every Frame is Maximum Effort (Scroll for the Chaos)
+            </p>
+        </div>
+        
+        <div class="masonry-grid">
+            
+            <div class="masonry-item comic-panel reveal-left">
+                <img src="https://i.ytimg.com/vi/Sy8nPI85Ih4/maxresdefault.jpg" alt="Deadpool 1">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">HIGHWAY MAYHEM</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-up">
+                <img src="https://www.looper.com/img/gallery/whats-with-deadpools-unicorn-obsession-and-is-it-too-weird-for-the-mcu/intro-1689040823.jpg" alt="Deadpool 2">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">MASKED MERCENARY</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-right">
+                <img src="https://roninkatana.com/product_images/uploaded_images/deadpoolphotos2.jpg" alt="Deadpool 3">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">DUAL KATANAS</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-left">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.Z2gikvT5ucex-7HmfoFmpAHaDt?pid=Api&P=0&h=180" alt="Deadpool 4">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">EXPLOSIVE ACTION</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-up">
+                <img src="https://people.com/thmb/Ckp7TG9c6-a2-ncJe5rtDcYNH4g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/hugh-jackman-ryan-reynolds-deadpool-012324-2-a40973bbd7354191947bc539eecc52f8.jpg" alt="Deadpool 5">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">REGENERATION</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-right">
+                <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2017/04/Blind-Al-from-Deadpool-the-movie.jpg" alt="Deadpool 6">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">HAND</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-left">
+                <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2024/12/deadpool-holding-dogpool-with-wolverine-in-deadpool-wolverine.jpg" alt="Deadpool 7">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">DOGPOOL</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-up">
+                <img src="https://wallpapers.com/images/hd/deadpool-movie-plain-poster-3by5jw964pn1uk0i.jpg" alt="Deadpool 8">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">FINAL BATTLE</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-right">
+                <img src="http://res.cloudinary.com/ybmedia/image/upload/c_crop,h_674,w_1200,x_0,y_2/c_fill,f_auto,h_900,q_auto,w_1600/v1/m/b/e/beb55b714f2ef924e31e23b56430742f19ef4741/Deadpool-Cameo-lineup.jpg" alt="Deadpool 9">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">COLOSSUS TEAM</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-left">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.iploFqliGl5CtViFCoAAaQHaEw?pid=Api&P=0&h=180" alt="Deadpool 10">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">VANESSA LOVE</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-up">
+                <img src="https://images.dailyhive.com/20170809063846/DP1.jpg" alt="Deadpool 11">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">THE SCOOTER</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-right">
+                <img src="https://comicbookmovie.com/images/articles/banners/197103.jpeg" alt="Deadpool 12">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">AJAX FIGHT</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-left">
+                <img src="https://www.slashfilm.com/img/gallery/deadpool-wolverine-concept-art-reveals-a-mind-blowing-wolverine-variant/l-intro-1724103035.jpg" alt="Deadpool 13">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">TEAM DEADPOOL</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-up">
+                <img src="https://i.pinimg.com/736x/a1/12/bc/a112bc2eabc1f28b4bc628a9ee766f4b.jpg" alt="Deadpool 14">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">...</h3>
+                </div>
+            </div>
+            
+            <div class="masonry-item comic-panel reveal-right">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.fmn-YrIwSo-PpQmtMMO3NgHaDt?pid=Api&P=0&h=180" alt="Deadpool 15">
+                <div class="image-overlay">
+                    <h3 class="comic-font text-2xl text-red-500">X-FORCE TEAM</h3>
+                </div>
+            </div>
+            
+        </div>
+        
+        <div class="text-center mt-12">
+            <p class="marker-font text-2xl text-gray-400 gallery-note opacity-0">
+                *Hover over images for titles. Click to... well, just admire them.*
+            </p>
+        </div>
+    </section>
+
+
+    <!-- TRAILERS SECTION -->
+    <section class="trailers-section min-h-screen py-20 bg-gradient-to-b from-black via-red-950 to-black">
+        <div class="container mx-auto px-4">
+            <h2 class="trailer-title comic-font text-7xl text-center mb-4 text-red-600 opacity-0" style="text-shadow: 3px 3px 0 #000;">
+                MOVIE TRAILERS
+            </h2>
+            <p class="trailer-subtitle text-center marker-font text-2xl mb-16 text-gray-400 opacity-0">
+                Watch Me Break Box Office Records (And Fourth Walls)
+            </p>
+            
+            <div class="trailer-grid">
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="ZIM1HydF9UA">
+                    <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?w=700&h=900&fit=crop" alt="Deadpool 2016">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">DEADPOOL (2016)</h3>
+                        <p class="text-lg text-gray-300">"From the studio that inexplicably sewed his mouth shut..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">🎬 Red Band Trailer</p>
+                    </div>
+                </div>
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="D86RtevtfrA">
+                    <img src="https://images.unsplash.com/photo-1608889825103-eb5ed706fc64?w=700&h=900&fit=crop" alt="Deadpool 2">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">DEADPOOL 2 (2018)</h3>
+                        <p class="text-lg text-gray-300">"After surviving a near fatal bovine attack..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">🎬 Official Trailer</p>
+                    </div>
+                </div>
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="73_1biulkYk">
+                    <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700&h=900&fit=crop" alt="Deadpool 3">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">DEADPOOL & WOLVERINE</h3>
+                        <p class="text-lg text-gray-300">"Marvel Jesus meets the grumpy Canadian..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">🎬 Teaser Trailer</p>
+                    </div>
+                </div>
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="4B1ZpT48MQ8">
+                    <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=700&h=900&fit=crop" alt="Behind Scenes">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">BEHIND THE SCENES</h3>
+                        <p class="text-lg text-gray-300">"How we made movie magic (and CGI budget disappear)..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">🎥 Featurette</p>
+                    </div>
+                </div>
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="bCBYJZ6QbUI">
+                    <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=700&h=900&fit=crop" alt="Bloopers">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">BLOOPERS & GAGS</h3>
+                        <p class="text-lg text-gray-300">"When Ryan forgets his lines and we keep rolling..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">😂 Gag Reel</p>
+                    </div>
+                </div>
+                
+                <div class="trailer-card comic-panel reveal-up" data-video="ONHBaC-pfsk">
+                    <img src="https://images.unsplash.com/photo-1516834474-48c0abc2a902?w=700&h=900&fit=crop" alt="Fan Made">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+                    <div class="play-button">
+                        <div class="play-icon"></div>
+                    </div>
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <h3 class="comic-font text-3xl text-red-500 mb-2">FAN TRIBUTE</h3>
+                        <p class="text-lg text-gray-300">"You guys made this. I'm just here for the credit..."</p>
+                        <p class="marker-font text-sm text-red-400 mt-2">❤️ Fan Made</p>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="marker-font text-2xl text-gray-400 trailer-note opacity-0">
+                    *Click any poster to watch. Side effects may include uncontrollable laughter.*
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO MODAL -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-container">
+            <button class="close-modal" id="closeModal">✕</button>
+            <iframe id="youtubePlayer" 
+                    src="" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+
+    <!-- SECTION 7: FINAL - Call to Action -->
+    <section class="final-section h-screen flex items-center justify-center bg-gradient-to-br from-red-900 via-black to-red-900 relative overflow-hidden">
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="final-title comic-font text-8xl mb-8 text-red-600 opacity-0 transform scale-50" style="text-shadow: 4px 4px 0 #000;">
+                READY FOR MORE?
+            </h2>
+            <p class="final-subtitle marker-font text-4xl mb-8 opacity-0 transform translate-y-10 text-gray-300">
+                Too Bad. This Is The End, Kid.
+            </p>
+            <div class="final-tagline marker-font text-2xl text-gray-400 opacity-0 mb-8">
+                (But seriously, thanks for scrolling. Your thumb must be tired.)
+            </div>
+            
+            <div class="final-buttons flex flex-wrap gap-6 justify-center opacity-0">
+                <button class="px-8 py-4 bg-red-600 hover:bg-red-700 comic-font text-2xl border-4 border-black transform hover:scale-110 transition-transform">
+                    HIRE ME 💰
+                </button>
+                <button class="px-8 py-4 bg-gray-800 hover:bg-gray-700 comic-font text-2xl border-4 border-black transform hover:scale-110 transition-transform">
+                    WATCH MOVIES 🎬
+                </button>
+                <button class="px-8 py-4 bg-yellow-600 hover:bg-yellow-700 comic-font text-2xl border-4 border-black transform hover:scale-110 transition-transform">
+                    BUY MERCH 👕
+                </button>
+            </div>
+            
+            <div class="mt-16">
+                <div class="speech-bubble inline-block max-w-2xl final-bubble opacity-0">
+                    <p class="marker-font text-xl">
+                        "P.S. If you enjoyed this, tell your friends. If you didn't... well, I know where you live. Just kidding. Or am I?"
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="text-9xl absolute animate-ping" style="top: 10%; left: 10%; animation-duration: 3s;">💥</div>
+            <div class="text-9xl absolute animate-ping" style="bottom: 20%; right: 15%; animation-duration: 4s; animation-delay: 1s;">⚡</div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
